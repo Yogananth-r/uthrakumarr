@@ -512,10 +512,11 @@ export default function Home() {
     </div>
 
     <div className="image-placeholder-row">
-      <div>CAMPAIGN IMAGE / 01</div>
-      <div>CAMPAIGN IMAGE / 02</div>
-      <div>CAMPAIGN IMAGE / 03</div>
-    </div>
+  <img src="/images/clients/IND CWC23.jpg" alt="Campaign image 1" />
+  <img src="/images/clients/BA Insight 1.png" alt="Campaign image 2" />
+  <img src="/images/clients/BA Insight 2.png" alt="Campaign image 3" />
+</div>
+
   </article>
 
 
@@ -544,9 +545,9 @@ export default function Home() {
     </div>
 
     <div className="image-placeholder-row">
-      <div>EVENT IMAGE / 01</div>
-      <div>EVENT IMAGE / 02</div>
-      <div>EVENT IMAGE / 03</div>
+      <img src="/images/clients/dindigul/overview-01.jpeg" alt="EVENT IMAGE / 01" />
+      <img src="/images/clients/dindigul/overview-02.jpeg" alt="EVENT IMAGE / 02" />
+      <img src="/images/clients/dindigul/overview-03.jpeg" alt="EVENT IMAGE / 03" />
     </div>
   </article>
 
@@ -576,9 +577,9 @@ export default function Home() {
     </div>
 
     <div className="image-placeholder-row">
-      <div>PROJECT IMAGE / 01</div>
-      <div>PROJECT IMAGE / 02</div>
-      <div>PROJECT IMAGE / 03</div>
+      <img src="/images/clients/roundglass/rg5.jpeg" alt="PROJECT IMAGE / 01" />
+      <img src="/images/clients/roundglass/rg2.jpeg" alt="PROJECT IMAGE / 02" />
+      <img src="/images/clients/roundglass/rg3.jpeg" alt="PROJECT IMAGE / 03" />
     </div>
   </article>
 
